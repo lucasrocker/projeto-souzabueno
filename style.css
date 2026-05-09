@@ -1,0 +1,203 @@
+/* RESET */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f8fb;
+    color: #333;
+}
+
+/* HEADER / NAV */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    background: linear-gradient(90deg, #1a237e, #3949ab);
+    padding: 15px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+li a:hover {
+    color: #90caf9;
+}
+
+/* FAIXA */
+.faixa {
+    height: 500px;
+    background-image: url('../imgs/enfermeiros.jpeg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+}
+
+.faixa::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    top: 0;
+    left: 0;
+}
+
+.faixa h1,
+.faixa h2 {
+    position: relative;
+    z-index: 1;
+}
+
+.faixa h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+.faixa h2 {
+    font-weight: 300;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1100px;
+    margin: -80px auto 40px;
+    padding: 20px;
+}
+
+/* CARD */
+.historia {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.historia:hover {
+    transform: translateY(-5px);
+}
+
+/* TEXTO */
+.texto {
+    text-align: left;
+}
+
+.texto h2 {
+    color: #1a237e;
+}
+
+.texto p {
+    line-height: 1.6;
+}
+
+/* IMAGEM */
+.imagem img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+/* FOOTER */
+footer {
+    background: #1a237e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .historia {
+        grid-template-columns: 1fr;
+    }
+
+    .faixa h1 {
+        font-size: 32px;
+    }
+}
+h1{
+    text-align: center;
+}
+/* TÍTULO */
+.titulo {
+    text-align: center;
+    margin: 40px 0 20px;
+}
+
+.titulo h1 {
+    color: #1a237e;
+    margin-bottom: 10px;
+}
+
+.titulo p {
+    color: #555;
+}
+
+/* GRID DE ESPECIALIDADES */
+.especialidades-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+/* CARD PADRÃO */
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* IMAGEM DO CARD */
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* TEXTO */
+.card h2 {
+    color: #1a237e;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.5;
+}
